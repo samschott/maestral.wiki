@@ -1,6 +1,6 @@
 ## Command line
 
-When running Maestral from the command line for the first time, it will guide through the initial setup.
+When running Maestral for the first time from the command line, it will guide through the initial setup.
 
 First, link your Dropbox account by following the provided link to retrieve your authorization token:
 ```
@@ -24,3 +24,6 @@ Exclude '/Work documents' from sync? [y/N]: N
 
 You can add lower-level folders manually later, by running ``maestral excluded add`` and see which folders are currently excluded with ``maestral excluded list``.
 
+## GUI
+
+When running Maestral for the first time from the GUI, it open a setup dialog which will guide you through the same steps as above.
