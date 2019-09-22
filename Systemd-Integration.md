@@ -26,7 +26,7 @@ systemctl --user daemon-reload
 
 This will start the maestral daemon with your default account on the next login. To sync a different account, use "maestral start --foreground --config-name CONFIG" instead and rename the service file accordingly.
 
-Maestral plays nicely with systemd. This means that it will notify systemd of its status while it is running and send log output to the journal. However, this requires the installation of additional Python packages (see the [install instructions](https://github.com/SamSchott/maestral-dropbox/wiki#installation)).
+Maestral plays nicely with systemd. This means that it will notify systemd of its status while it is running and send log output to the journal. However, this requires the installation of additional Python packages (see the [Installation Requirements](https://github.com/SamSchott/maestral-dropbox/wiki/Installation-Requirements#systemd-integration).
 
 ## macOS (launchd)
 
