@@ -30,7 +30,7 @@ Maestral plays nicely with systemd. This means that it will notify systemd of it
 
 ## macOS (launchd)
 
-Create the following XML "plist" file and copy it to "~/Library/LaunchAgents/com.samschott.maestral.daemon.plist".
+Create the following XML "plist" file and copy it to "~/Library/LaunchAgents/com.maestral.daemon.plist".
 
 ```plist
 <?xml version="1.0" encoding="UTF-8"?>
@@ -38,7 +38,7 @@ Create the following XML "plist" file and copy it to "~/Library/LaunchAgents/com
 <plist version="1.0">
 <dict>
 	<key>Label</key>
-	<string>com.samschott.maestral.daemon</string>
+	<string>com.maestral.daemon</string>
 	<key>ProcessType</key>
 	<string>Interactive</string>
 	<key>ProgramArguments</key>
@@ -51,4 +51,4 @@ Create the following XML "plist" file and copy it to "~/Library/LaunchAgents/com
 </plist>
 ```
 
-This will start the maestral daemon with your default account on the next login. To sync a different account, use "maestral start --foreground --config-name CONFIG" instead and replace "com.samschott.maestral.daemon" with a different string in both the file content and name.
+This will start the maestral daemon with your default account on the next login. To sync a different account, use "maestral start --foreground --config-name CONFIG" instead and replace "com.maestral.daemon" with a different string in both the file content and name.
