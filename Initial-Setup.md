@@ -27,3 +27,15 @@ You can add lower-level folders manually later, by running ``maestral excluded a
 ## GUI
 
 When running Maestral for the first time from the GUI, it open a setup dialog which will guide you through the same steps as above.
+
+Link Maestral:
+
+<img src="https://raw.github.com/SamSchott/maestral-dropbox/develop/screenshots/setup_1_link.png" width="500"/>
+
+Choose your Dropbox folder location:
+
+<img src="https://raw.github.com/SamSchott/maestral-dropbox/develop/screenshots/setup_2_fodler.png" width="500"/>
+
+Choose which folders to sync:
+
+<img src="https://raw.github.com/SamSchott/maestral-dropbox/develop/screenshots/setup_3_exclude.png" width="500"/>
