@@ -14,5 +14,5 @@
 1. [Excluded Files](./Excluded-Files)
 2. [Symlinks](./Symlinks)
 3. [Case-Sensitive File Systems](./Case-sensitive-file-systems)
-4. [Supported Dropbox Locations](./Supported Dropbox-Locations)
+4. [Supported Dropbox Locations](./Supported-Dropbox-Locations)
 
