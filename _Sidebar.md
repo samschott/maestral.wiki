@@ -5,9 +5,8 @@
 3. [Graphical Interface](./Graphical-Interface)
 4. [Command Line Interface](./Command-Line-Interface)
 5. [Systemd Integration](./Systemd-Integration)
-6. [Dependencies](./Systemd-Integration)
-7. [Acknowledgements](./Acknowledgements)
-8. [Privacy Policy](./Privacy-Policy)
+6. [Acknowledgements](./Acknowledgements)
+7. [Privacy Policy](./Privacy-Policy)
 
 ## Syncing
 
