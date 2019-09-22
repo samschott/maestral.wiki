@@ -22,11 +22,6 @@ $ python3 -m pip install --upgrade --pre maestral
 ```
 ``pip`` will automatically install all dependencies that are required to run Maestral form the command line. If you intend to use the graphical user interface, you also need to install PyQt5, either from PyPI or from your platforms package manager.
 
-Maestral also facilitates integration with systemd, by notifying systemd when it has been successfully started or is about to shut down, by sending status notifications to systemd and by logging to its journal. This support requires additional python packages ``systemd-python`` and ``sdnotify``. They will be automatically installed when specifying the 'systemd' extra in the installation command
-```console
-$ python3 -m pip install --upgrade maestral[systemd]
-```
-but ``systemd-python`` may require additional system packages to function properly. Please refer to its documentation for full installation instructions
 
 ## Getting started
 
