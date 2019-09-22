@@ -4,7 +4,7 @@
 2. [Initial Setup](./Initial-Setup)
 3. [Graphical Interface](./Graphical-Interface)
 4. [Command Line Interface](./Command-Line-Interface)
-5. [Systemd Integration](./Systemd-Integration)
+5. [systemd / launchd](./Systemd-Integration)
 6. [Acknowledgements](./Acknowledgements)
 7. [Privacy Policy](./Privacy-Policy)
 
