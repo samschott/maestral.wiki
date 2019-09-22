@@ -18,6 +18,15 @@ The GUI is regularly tested on the platforms which I use:
 * CentOS 6
 * Fedora 29
 
-## App Bundle
+## systemd integration
+
+Maestral also facilitates integration with systemd, by notifying systemd when it has been successfully started or is about to shut down, by sending status notifications to systemd and by logging to its journal. This support requires the additional Python packages [systemd-python](https://github.com/systemd/python-systemd) and [sdnotify](https://pypi.org/project/sdnotify/). They will be automatically installed when specifying the 'systemd' extra in the installation command:
+```
+$ python3 -m pip install --upgrade maestral[systemd]
+```
+but systemd-python may require additional system packages to function properly. Please refer to its documentation for full installation instructions
+
+
+## App bundle
 
 The application bundle, available from the [Releases](https://github.com/SamSchott/maestral-dropbox/releases) tab for macOS High Sierra and higher, comes with all requirements bundled. There is no need for any additional installations.
