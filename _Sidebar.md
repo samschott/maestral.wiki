@@ -11,8 +11,9 @@
 
 ## Syncing
 
-1. [Excluded Files](./Excluded-Files)
-2. [Symlinks](./Symlinks)
-3. [Case-Sensitive File Systems](./Case-sensitive-file-systems)
-4. [Supported Dropbox Locations](./Supported-Dropbox-Locations)
+1. [Multiple Dropbox Accounts](./Multiple-Dropbox-Accounts)
+2. [Excluded Files](./Excluded-Files)
+3. [Symlinks](./Symlinks)
+4. [Case-Sensitive File Systems](./Case-sensitive-file-systems)
+5. [Supported Dropbox Locations](./Supported-Dropbox-Locations)
 
