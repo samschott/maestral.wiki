@@ -1,0 +1,2 @@
+- The config module mostly uses code from the [Spyder IDE](https://github.com/spyder-ide).
+- The MaestralApiClient is based on the work from [Orphilia](https://github.com/ksiazkowicz/orphilia-dropbox).
