@@ -10,7 +10,7 @@ First, link your Dropbox account by following the provided link to retrieve your
 Enter the authorization token here:
 ```
 
-Then, give a location for you local Dropbox folder. A default in your home directory will be provided:
+Then, give a location for you local Dropbox folder. A reasonable default will be provided:
 ```
 Please give Dropbox folder location or press enter for default [~/Dropbox (Maestral)]:
 ```
