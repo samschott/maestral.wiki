@@ -1,6 +1,6 @@
-Main commands:
+The main commands are:
 
-```terminal
+```
 Usage: maestral [OPTIONS] COMMAND [ARGS]...
 
   Maestral Dropbox Client for Linux and macOS.
@@ -29,4 +29,37 @@ Commands:
   status         Returns the current status of the Maestral daemon.
   stop           Stops the Maestral daemon.
   unlink         Unlinks your Dropbox account.
+```
+
+The `config` command group can be used to manage different Maestral configurations, for instance for separate Dropbox accounts:
+
+```
+Usage: maestral config [OPTIONS] COMMAND [ARGS]...
+
+  Manage different Maestral configuration environments.
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  delete  Remove a Maestral configuration.
+  list    List all Maestral configurations.
+  new     Set up and activate a fresh Maestral configuration.
+```
+More details are given in the [Multiple Dropbox Accounts](./Multiple-Dropbox-Accounts) page.
+
+The `excluded` command group can be used to view and manage excluded folders:
+
+```
+Usage: maestral excluded [OPTIONS] COMMAND [ARGS]...
+
+  View and manage excluded folders.
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  add     Adds a folder to the excluded list and re-syncs.
+  list    Lists all excluded folders.
+  remove  Removes a folder from the excluded list and re-syncs.
 ```
