@@ -1,0 +1,1 @@
+Network drives and some external hard drives are not supported as locations for the Dropbox folder because Maestral will not be notified of file changes in those locations.
