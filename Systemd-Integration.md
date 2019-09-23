@@ -1,6 +1,6 @@
 File syncing should happen in the background and should require as little user interaction as possible. To simplify this, the GUI includes an option to automatically start on login.
 
-This can also be done for the daemon only, by registering it with `launchd` on macOS or `systemd` on most Linux platforms. This can be done as follows:
+This can also be done for the daemon only, by registering it with `launchd` on macOS or `systemd` on most Linux platforms.
 
 ## Linux (systemd)
 
@@ -19,12 +19,12 @@ ExecStop=/home/samschott/.local/bin/maestral stop
 [Install]
 WantedBy=default.target
 ```
-To activate load the systemd service, run the following in your console:
+To activate the systemd service, run the following in your console:
 ```shell
 systemctl --user daemon-reload
 ```
 
-This will start the maestral daemon with your default account on the next login. To sync a different account, use "maestral start --foreground --config-name CONFIG" instead and rename the service file accordingly.
+On your next login, the maestral daemon will be started automatically. To sync a different account, configure it first and use "maestral start --foreground --config-name CONFIG" instead (and rename the service file accordingly).
 
 Maestral plays nicely with systemd. This means that it will notify systemd of its status while it is running and send log output to the journal. However, this requires the installation of additional Python packages (see the [Installation Requirements](https://github.com/SamSchott/maestral-dropbox/wiki/Installation-Requirements#systemd-integration)).
 
