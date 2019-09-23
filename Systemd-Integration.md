@@ -1,4 +1,4 @@
-File syncing should happen in the background and should require as little user interaction as possible. To simplify this, the GUI includes an option to automatically start Maestral on login.
+File syncing should happen in the background and should require as little user interaction as possible. To simplify this, the GUI includes an option to automatically start on login.
 
 This can also be done for the daemon only, by registering it with `launchd` on macOS or `systemd` on most Linux platforms. This can be done as follows:
 
