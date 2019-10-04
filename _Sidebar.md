@@ -7,7 +7,6 @@
 5. [systemd / launchd](./Systemd-Integration)
 6. [Acknowledgements](./Acknowledgements)
 7. [Privacy Policy](./Privacy-Policy)
-8. [Why the name?](./Why-the-name?)
 
 ## Syncing
 
