@@ -1,10 +1,10 @@
-File syncing should happen in the background and should require as little user interaction as possible. To simplify this, the GUI includes an option to automatically start on login.
+File syncing should happen in the background and should require as little user interaction as possible. To simplify this, the GUI includes an option to automatically start on login. On macOS, this will create an appropriate launchd service which will show up as a "Login item" in System Preferences. On Linux, this will create an appropriate ".desktop" entry.
 
-This can also be done for the daemon only, by registering it with `launchd` on macOS or `systemd` on most Linux platforms.
+It is possible to achieve similar functionality for the daemon only, by manually registering it with `launchd` on macOS or `systemd` on most Linux platforms. For Maestral to fully support `systemd` integration, you will have to install with the systemd option: `pip install -U maestral[systemd]`. 
 
 ## Linux (systemd)
 
-Create the following file in "~/.local/share/systemd/user/maestral.service"
+Create a ".service" file at "~/.local/share/systemd/user/maestral.service", for example:
 
 ```ini
 [Unit]
@@ -13,15 +13,11 @@ Description=Maestral daemon
 [Service]
 Type=notify
 NotifyAccess=exec
-ExecStart=/home/samschott/.local/bin/maestral start --foreground
-ExecStop=/home/samschott/.local/bin/maestral stop
+ExecStart=/usr/bin/python3 /home/parallels/.local/bin/maestral start -f
+ExecStop=/usr/bin/python3 /home/parallels/.local/bin/maestral stop
 
 [Install]
 WantedBy=default.target
-```
-To activate the systemd service, run the following in your console:
-```shell
-systemctl --user daemon-reload
 ```
 
 On your next login, the maestral daemon will be started automatically. To sync a different account, configure it first and use "maestral start --foreground --config-name CONFIG" instead (and rename the service file accordingly).
