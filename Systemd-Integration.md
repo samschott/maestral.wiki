@@ -39,7 +39,7 @@ Create the following XML "plist" file and copy it to "~/Library/LaunchAgents/com
 	<string>Interactive</string>
 	<key>ProgramArguments</key>
 	<array>
-		<string>maestral start --foreground</string>
+		<string>maestral start -f</string>
 	</array>
 	<key>RunAtLoad</key>
 	<true/>
