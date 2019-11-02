@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/SamSchott/maestral-dropbox/master/maestral/gui/resources/Maestral.png" align="right" title="Maestral" width="110" height="110"> Welcome to the Maestral wiki! These pages provide support for and answers to common questions about Maestral. You can you use the table of content on the right to navigate this wiki.
+<img src="https://raw.githubusercontent.com/SamSchott/maestral-dropbox/master/maestral/gui/resources/maestral.png" align="right" title="Maestral" width="110" height="110"> Welcome to the Maestral wiki! These pages provide support for and answers to common questions about Maestral. You can you use the table of content on the right to navigate this wiki.
 
 ## About
 
