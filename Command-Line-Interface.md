@@ -11,6 +11,7 @@ Options:
 Commands:
   about          Returns the version number and other information.
   account-info   Prints your Dropbox account information.
+  activity       Live view of all items being synced.
   config         Manage different Maestral configuration environments.
   errors         Lists all sync errors.
   excluded       View and manage excluded folders.
