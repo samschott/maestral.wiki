@@ -1,6 +1,6 @@
 ## Command line
 
-When running Maestral for the first time from the command line, it will guide through the initial setup. First, link your Dropbox account by following the provided link to retrieve your authorization token:
+When running Maestral for the first time from the command line, it will guide you through the initial setup. First, link your Dropbox account by following the provided link to retrieve your authorization token:
 ```
 1. Go to: https://www.dropbox.com/oauth2/authorize? ...
 2. Click "Allow" (you might have to log in first).
