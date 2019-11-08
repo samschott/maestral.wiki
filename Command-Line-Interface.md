@@ -43,9 +43,9 @@ Options:
   --help  Show this message and exit.
 
 Commands:
-  delete  Remove a Maestral configuration.
+  add     Set up and activate a fresh Maestral configuration.
   list    List all Maestral configurations.
-  new     Set up and activate a fresh Maestral configuration.
+  remove  Remove a Maestral configuration.
 ```
 More details are given in the [Multiple Dropbox Accounts](./Multiple-Dropbox-Accounts) page.
 
