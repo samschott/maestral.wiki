@@ -1,8 +1,8 @@
 Maestral currently supports the syncing of multiple Dropbox accounts by running multiple instances. This needs to be configured from the command line. For example, before running `maestral gui`, one can set up a new configuration with `maestral config new`. The configuration name should then be given as command line option `--config-name` before running maestral. For example:
 
 ```shell
-$ maestral config new "personal"
-$ maestral config new "work"
+$ maestral config add "personal"
+$ maestral config add "work"
 $ maestral gui --config-name="personal"
 $ maestral gui --config-name="work"
 ```
