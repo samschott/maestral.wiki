@@ -1,4 +1,6 @@
-The main commands are:
+## Overview
+
+You can get an overview over all available commands by just typing `maestral` or `maestral --help` in the command line:
 
 ```
 Usage: maestral [OPTIONS] COMMAND [ARGS]...
@@ -32,35 +34,33 @@ Commands:
   unlink         Unlinks your Dropbox account.
 ```
 
-The `config` command group can be used to manage different Maestral configurations, for instance for separate Dropbox accounts:
+Help on a specific command is available through `maestral COMMAND --help` and will list allowed arguments and options.
 
+Most commands will always work, e.g., `maestral set-dir`, `maestral unlink`, but some require a running Maestral daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
+
+## Command groups
+
+Of the above list, `config`, `excluded ` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
+
+The `config` command group can be used to manage separate Maestral configurations, for instance for separate Dropbox accounts. It provides the commands:
 ```
-Usage: maestral config [OPTIONS] COMMAND [ARGS]...
-
-  Manage different Maestral configuration environments.
-
-Options:
-  --help  Show this message and exit.
-
-Commands:
-  add     Set up and activate a fresh Maestral configuration.
-  list    List all Maestral configurations.
-  remove  Remove a Maestral configuration.
+add     Set up and activate a fresh Maestral configuration.
+list    List all Maestral configurations.
+remove  Remove a Maestral configuration.
 ```
-More details are given in the [Multiple Dropbox Accounts](./Multiple-Dropbox-Accounts) page.
+Once a new configuration has been created, you can provided it as an optional parameter to other commands. For instance `maestral unlink --config-name 'private'` will unlink the account from the 'private' configuration. This functionality is currently only available through the CLI and more details are given in the [Multiple Dropbox Accounts](./Multiple-Dropbox-Accounts) page.
 
 The `excluded` command group can be used to view and manage excluded folders:
-
 ```
-Usage: maestral excluded [OPTIONS] COMMAND [ARGS]...
-
-  View and manage excluded folders.
-
-Options:
-  --help  Show this message and exit.
-
-Commands:
-  add     Adds a folder to the excluded list and re-syncs.
-  list    Lists all excluded folders.
-  remove  Removes a folder from the excluded list and re-syncs.
+add     Adds a folder to the excluded list and re-syncs.
+list    Lists all excluded folders.
+remove  Removes a folder from the excluded list and re-syncs.
 ```
+
+The `log` command group provides an interface to manage Maestral's log output:
+```
+clear  Clears Maestral's log file.
+level  Gets or sets the log level.
+show   Prints Maestral's logs to the console.
+```
+Changes to the log level will immediately affect a running Maestral instance. This functionality is currently only available through the CLI. 
