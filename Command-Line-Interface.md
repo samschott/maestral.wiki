@@ -22,7 +22,7 @@ Commands:
   ls             Lists contents of a Dropbox directory.
   notify         Enables or disables system notifications.
   pause          Pauses syncing.
-  rebuild-index  Prints your Dropbox account information.
+  rebuild-index  Rebuilds Maestral's index. May take several minutes.
   restart        Restarts the Maestral daemon.
   resume         Resumes syncing.
   set-dir        Change the location of your Dropbox folder.
