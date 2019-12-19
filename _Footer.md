@@ -1,1 +1,0 @@
-(c) 2018 - 2019, Maestral contributors.
