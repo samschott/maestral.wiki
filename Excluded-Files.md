@@ -19,7 +19,6 @@ The following system files will be ignored by Maestral, following the behaviour 
 
 * Names that start with "\~$" or ".\~"
 * Names start with "\~" and end with ".tmp"
-* Temporary files created during safe-save in macOS, such as "example.txt.sb-28769"
 
 ## Sync issues
 
