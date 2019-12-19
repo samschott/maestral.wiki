@@ -22,7 +22,7 @@ The following system files will be ignored by Maestral, following the behaviour 
 
 ## Sync issues
 
-You will be notified of sync issues through the GUI or CLI. The following file names may result in sync issues:
+You will be notified of sync issues through the GUI and can list them with `maestral errors` from the CLI. The following file names may result in sync issues:
 
 #### Incompatible characters for all operating systems
 
@@ -36,6 +36,10 @@ Note: Some emojis can also cause sync issues.
 #### Maximum path length
 
 File paths with more than 300 components won't sync.
+
+#### Maximum file size
+
+Single files larger than 350 GB cannot be synced with Dropbox.
 
 #### Incompatible characters with Windows
 
