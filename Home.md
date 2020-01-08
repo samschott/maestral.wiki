@@ -10,6 +10,8 @@ The focus on "simple" file syncing does come with advantages: on macOS, the Maes
 
 Finally, since Maestral is not an official Dropbox App but just a third-party application, it will not count towards the three devices limit for basic Dropbox accounts.
 
+![screenshot Fedora](https://raw.githubusercontent.com/SamSchott/maestral-dropbox/master/screenshots/Ubuntu.png)
+
 ## Installation
 
 A binary is provided for macOS High Sierra and higher and can be downloaded from the Releases tab. On other platforms, download and install the Python package from PyPI:
