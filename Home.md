@@ -10,8 +10,6 @@ The focus on "simple" file syncing does come with advantages: on macOS, the Maes
 
 Finally, since Maestral is not an official Dropbox App but just a third-party application, it will not count towards the three devices limit for basic Dropbox accounts.
 
-![screenshot Fedora](https://raw.githubusercontent.com/SamSchott/maestral-dropbox/master/screenshots/Ubuntu.png)
-
 ## Installation
 
 A binary is provided for macOS High Sierra and higher and can be downloaded from the Releases tab. On other platforms, download and install the Python package from PyPI:
@@ -33,3 +31,5 @@ To run Maestral with a GUI, open the installed app on macOS or run ``maestral gu
 To start Maestral as a command line app, run ``maestral start``. You will be guided through the same setup, but through command line dialogs. When finished, Maestral will keep running in the background as a daemon. You can pause and resume syncing by running ``maestral pause`` and ``maestral resume`` and change sync settings through various commands. To view all available commands, run ``maestral --help``.
 
 Finally, you can always attach a GUI to a running Maestral daemon by running ``maestral gui`` from the command line.
+
+![screenshot Fedora](https://raw.githubusercontent.com/SamSchott/maestral-dropbox/master/screenshots/Ubuntu.png)
