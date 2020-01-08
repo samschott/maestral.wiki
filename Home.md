@@ -16,12 +16,13 @@ A binary is provided for macOS High Sierra and higher and can be downloaded from
 ```console
 $ python3 -m pip install --upgrade maestral
 ```
-You can also install the latest beta:
-```console
-$ python3 -m pip install --upgrade --pre maestral
-```
-``pip`` will automatically install all dependencies that are required to run Maestral form the command line. If you intend to use the graphical user interface, you also need to install PyQt5, either from PyPI or from your platforms package manager.
+`pip` will automatically install all dependencies that are required to run Maestral form the command line. If you intend to use the graphical user interface, you also need to install PyQt5, either from PyPI or from your platform's package manager.
 
+For the Maestral daemon to integrate with systemd, please install the systemd extra:
+```console
+$ python3 -m pip install --upgrade maestral[systemd]
+```
+Details on systemd integration are given [here](https://github.com/SamSchott/maestral-dropbox/wiki/Systemd-Integration).
 
 ## Getting started
 
