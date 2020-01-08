@@ -8,7 +8,7 @@ Currently, Maestral does not support Dropbox Paper, the management of Dropbox te
 
 The focus on "simple" file syncing does come with advantages: on macOS, the Maestral App bundle is 80% smaller than the official Dropbox app (50 MB vs 290 MB) and uses much less memory (100 MB vs 800 MB for a medium sized Dropbox on macOS). The memory usage will depend on the size of your synced Dropbox folder and can be further reduced when running Maestral without a GUI.
 
-Finally, since Maestral is not an official Dropbox client but just a connected application, it will not count towards the three devices limit for basic Dropbox accounts.
+Finally, since Maestral is not an official Dropbox App but just a third-party application, it will not count towards the three devices limit for basic Dropbox accounts.
 
 ## Installation
 
