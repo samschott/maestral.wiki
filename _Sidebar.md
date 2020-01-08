@@ -2,7 +2,7 @@
 
 1. [Installation Requirements](./Installation-Requirements)
 2. [Initial Setup](./Initial-Setup)
-3. [Graphical Interface](./Graphical-Interface)
+3. [Graphical User Interface](./Graphical-Interface)
 4. [Command Line Interface](./Command-Line-Interface)
 5. [systemd / launchd](./Systemd-Integration)
 6. [Acknowledgements](./Acknowledgements)
