@@ -1,6 +1,6 @@
 File syncing should happen in the background and should require as little user interaction as possible. To simplify this, the GUI includes an option to automatically start on login. On macOS, this will create an appropriate launchd service which will show up as a "Login item" in System Preferences. On Linux, this will create an appropriate ".desktop" entry.
 
-It is possible to achieve similar functionality for the daemon only, by manually registering it with `launchd` on macOS or `systemd` on most Linux platforms. For Maestral to fully support `systemd` integration, you will have to install with the systemd option: `pip install -U maestral[systemd]`. 
+It is possible to achieve similar functionality for the daemon only, by manually registering it with `launchd` on macOS or `systemd` on most Linux platforms. For Maestral to fully support `systemd` integration, you will have to install it with the systemd option: `pip install -U maestral[systemd]`. 
 
 ## Linux (systemd)
 
