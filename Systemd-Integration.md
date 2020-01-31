@@ -9,12 +9,16 @@ Create a ".service" file at "~/.local/share/systemd/user/maestral.service", for 
 ```ini
 [Unit]
 Description=Maestral daemon
+Documentation = "https://github.com/SamSchott/maestral-dropbox/wiki"
 
 [Service]
 Type=notify
 NotifyAccess=exec
-ExecStart=/usr/bin/python3 /home/parallels/.local/bin/maestral start -f
-ExecStop=/usr/bin/python3 /home/parallels/.local/bin/maestral stop
+ExecStart=/usr/bin/maestral start -f
+ExecStop=/usr/bin/maestral stop
+RestartSec = 1
+Restart = on-failure
+WatchdogSec = 30s
 
 [Install]
 WantedBy=default.target
