@@ -11,32 +11,32 @@ Options:
   --help  Show this message and exit.
 
 Commands:
-  about          Returns the version number and other information.
-  account-info   Prints your Dropbox account information.
-  activity       Live view of all items being synced.
-  config         Manage different Maestral configuration environments.
-  errors         Lists all sync errors.
-  excluded       View and manage excluded folders.
-  file-status    Returns the current sync status of a given file or folder.
   gui            Runs Maestral with a GUI.
-  link           Links Maestral with your Dropbox account.
-  log            View and manage Maestral's log.
-  ls             Lists contents of a Dropbox directory.
-  notify         Enables or disables system notifications.
-  pause          Pauses syncing.
-  rebuild-index  Rebuilds Maestral's index. May take several minutes.
-  restart        Restarts the Maestral daemon.
-  resume         Resumes syncing.
-  set-dir        Change the location of your Dropbox folder.
   start          Starts the Maestral as a daemon.
-  status         Returns the current status of the Maestral daemon.
   stop           Stops the Maestral daemon.
+  restart        Restarts the Maestral daemon.
+  pause          Pauses syncing.
+  resume         Resumes syncing.
+  status         Returns the current status of the Maestral daemon.
+  file-status    Returns the current sync status of a given file or folder.
+  activity       Live view of all items being synced.
+  ls             Lists contents of a Dropbox directory.
+  link           Links Maestral with your Dropbox account.
   unlink         Unlinks your Dropbox account.
+  set-dir        Change the location of your Dropbox folder.
+  excluded       View and manage excluded folders.
+  rebuild-index  Rebuilds Maestral's index.
+  config         Manage different Maestral configuration environments.
+  notifications  Enables or disables notifications for file changes.
+  analytics      Enables or disables sharing crash reports.
+  log            View and manage Maestral's log.
+  account-info   Prints your Dropbox account information.
+  about          Returns the version number and other information.
 ```
 
 Help on a specific command is available through `maestral COMMAND --help` and will list allowed arguments and options.
 
-Most commands will always work, e.g., `maestral set-dir`, `maestral unlink`, but some require a running Maestral daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
+Some commands will always work, e.g., `maestral set-dir` and `maestral unlink`, but some require a running Maestral daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
 
 ## Command groups
 
