@@ -20,11 +20,20 @@ The GUI is regularly tested on the platforms which I use:
 
 ## systemd integration
 
-Maestral also facilitates integration with systemd, by notifying systemd when it has been successfully started or is about to shut down, by sending status notifications to systemd and by logging to its journal. This support requires the additional Python packages [systemd-python](https://github.com/systemd/python-systemd) and [sdnotify](https://pypi.org/project/sdnotify/). They will be automatically installed when specifying the 'systemd' extra in the installation command:
+Maestral also facilitates integration with systemd, by notifying systemd when it has been successfully started or is about to shut down, by sending status notifications to systemd and by logging to its journal. This support requires the additional Python packages [python-systemd](https://github.com/systemd/python-systemd) and [sdnotify](https://pypi.org/project/sdnotify/). They will be automatically installed when specifying the 'systemd' extra in the installation command:
 ```
 $ python3 -m pip install --upgrade maestral[systemd]
 ```
-but systemd-python may require additional system packages to function properly. Please refer to its documentation for full installation instructions
+but `python-systemd` may require additional system packages to function properly. It is therefore recommended to install it through your distribution's package manager instead:
+
+On Fedora/RHEL/CentOS
+```
+dnf install python-systemd python3-systemd
+```
+On Debian/Ubuntu/Mint
+```
+apt-get install python-systemd python3-systemd
+```
 
 
 ## App bundle
