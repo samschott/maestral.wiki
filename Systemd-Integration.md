@@ -19,20 +19,20 @@ To run the maestral daemon with systemd, you can then create a "service" file at
 
 ```ini
 [Unit]
-Description=Maestral daemon
+Description = Maestral daemon
 Documentation = "https://github.com/SamSchott/maestral-dropbox/wiki"
 
 [Service]
-Type=notify
-NotifyAccess=exec
-ExecStart=/usr/bin/maestral start -f
-ExecStop=/usr/bin/maestral stop
+Type = notify
+NotifyAccess = exec
+ExecStart = /usr/bin/maestral start -f
+ExecStop = /usr/bin/maestral stop
 RestartSec = 1
 Restart = on-failure
 WatchdogSec = 30s
 
 [Install]
-WantedBy=default.target
+WantedBy = default.target
 ```
 This configures maestral as a notify service, i.e., systemd will expect it to send period status updates.
 
