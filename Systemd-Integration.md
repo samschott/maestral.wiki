@@ -15,7 +15,7 @@ On Debian/Ubuntu/Mint
 apt-get install python-systemd python3-systemd
 ```
 
-To run the maestral daemon with systemd, you can then create a "service" file at "~/.local/share/systemd/user/maestral.service", for example with the following content:
+To run the maestral daemon with systemd, you can then create a "service" file at "~/.config/systemd/user/maestral.service", for example with the following content:
 
 ```ini
 [Unit]
