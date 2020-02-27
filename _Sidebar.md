@@ -5,8 +5,9 @@
 3. [Graphical User Interface](./Graphical-Interface)
 4. [Command Line Interface](./Command-Line-Interface)
 5. [systemd / launchd](./Systemd-Integration)
-6. [Privacy Policy](./Privacy-Policy)
-7. [Acknowledgements](./Acknowledgements)
+6. [systemd / launchd](./Systemd-Integration)
+7. [Configuration file](./Config-File)
+8. [Acknowledgements](./Acknowledgements)
 
 
 ## Syncing
