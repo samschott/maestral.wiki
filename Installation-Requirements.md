@@ -7,11 +7,20 @@ Maestral may also run on other platforms (apart from Windows). If you manage to 
 
 ## GUI
 
-The GUI is written entirely in PyQt5 and will require PyQt 5.9 or higher. For a consistent user interface and dark-mode support on macOS, you will need PyQt5 5.12 or higher.
+The GUI is provided a separate package `maestral-qt` and a native Cocoa GUI for macOS is in development (`maestral-cocoa`). The current GUI requires PyQt 5.9 or higher. For a consistent user interface and dark-mode support on macOS, you will need PyQt5 5.12 or higher.
 
-Since the GUI is a system tray / menu bar app, it does require a desktop environment with a system tray. This is no longer the case in Gnome 2.6+, although Ubuntu ships with its own system tray extension. For Gnome desktop environments that do not provide a system tray, I recommend installing [gnome-shell-extension-appindicator](https://github.com/ubuntu/gnome-shell-extension-appindicator).
 
-The GUI is regularly tested on the platforms which I use:
+To install the GUI, you can either specify the gui extra when install Maestral
+
+```
+$ python3 -m pip install --upgrade maestral[gui]
+```
+
+or directly pip-install `maestral-qt`.
+
+Since the GUI is a system tray / menu bar app, it does require a desktop environment with a system tray. This is no longer the case in Gnome 2.6+, although Ubuntu ships with its own system tray extension. For Gnome desktop environments that do not provide a system tray, the [gnome-shell-extension-appindicator](https://github.com/ubuntu/gnome-shell-extension-appindicator) is recommended.
+
+The GUI is regularly tested on the platforms which I have access to:
 
 * macOS Mojave
 * Ubuntu 18.04 LTS “Bionic Beaver”
@@ -20,11 +29,11 @@ The GUI is regularly tested on the platforms which I use:
 
 ## systemd integration
 
-Maestral also facilitates integration with systemd, by notifying systemd when it has been successfully started or is about to shut down, by sending status notifications to systemd and by logging to its journal. This support requires the additional Python packages [python-systemd](https://github.com/systemd/python-systemd) and [sdnotify](https://pypi.org/project/sdnotify/). They will be automatically installed when specifying the 'systemd' extra in the installation command:
+Maestral also facilitates integration with systemd, by notifying systemd when it has been successfully started or is about to shut down, by sending status notifications to systemd and by logging to its journal. Logging to the journal requires [python-systemd](https://github.com/systemd/python-systemd) which is currently not a dependency but will be installed when specifying the 'syslog' extra in the installation command:
 ```
-$ python3 -m pip install --upgrade maestral[systemd]
+$ python3 -m pip install --upgrade maestral[syslog]
 ```
-but `python-systemd` may require additional system packages to function properly. It is therefore recommended to install it through your distribution's package manager instead:
+However, `python-systemd` may require additional system packages to function properly and a simple pip-install may be insufficient. It is therefore recommended to install it through your distribution's package manager instead:
 
 On Fedora/RHEL/CentOS
 ```
