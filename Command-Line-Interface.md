@@ -15,40 +15,33 @@ Commands:
   start          Starts the Maestral as a daemon.
   stop           Stops the Maestral daemon.
   restart        Restarts the Maestral daemon.
+  autostart      Start the maestral daemon on log-in.
   pause          Pauses syncing.
   resume         Resumes syncing.
   status         Returns the current status of the Maestral daemon.
   file-status    Returns the current sync status of a given file or folder.
   activity       Live view of all items being synced.
-  ls             Lists contents of a Dropbox directory.
   link           Links Maestral with your Dropbox account.
   unlink         Unlinks your Dropbox account.
-  set-dir        Change the location of your Dropbox folder.
+  move-dir       Change the location of your Dropbox folder.
   excluded       View and manage excluded folders.
   rebuild-index  Rebuilds Maestral's index.
-  config         Manage different Maestral configuration environments.
-  notifications  Enables or disables notifications for file changes.
-  analytics      Enables or disables sharing crash reports.
+  configs        Lists all configured Dropbox accounts.
+  notify         Manage Desktop notifications.
+  analytics      Enables or disables sharing error reports.
   log            View and manage Maestral's log.
   account-info   Prints your Dropbox account information.
   about          Returns the version number and other information.
+  ls             Lists contents of a Dropbox directory.
 ```
 
 Help on a specific command is available through `maestral COMMAND --help` and will list allowed arguments and options.
 
-Some commands will always work, e.g., `maestral set-dir` and `maestral unlink`, but some require a running Maestral daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
+Some commands will always work, e.g., `maestral move-dir` and `maestral unlink`, but some require a running Maestral daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
 
 ## Command groups
 
-Of the above list, `config`, `excluded ` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
-
-The `config` command group can be used to manage separate Maestral configurations, for instance for separate Dropbox accounts. It provides the commands:
-```
-add     Set up and activate a fresh Maestral configuration.
-list    List all Maestral configurations.
-remove  Remove a Maestral configuration.
-```
-Once a new configuration has been created, you can provided it as an optional parameter to other commands. For instance `maestral unlink --config-name 'private'` will unlink the account from the 'private' configuration. This functionality is currently only available through the CLI and more details are given in the [Multiple Dropbox Accounts](./Multiple-Dropbox-Accounts) page.
+Of the above list, `excluded ` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
 
 The `excluded` command group can be used to view and manage excluded folders:
 ```
