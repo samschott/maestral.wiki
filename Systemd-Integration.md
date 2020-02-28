@@ -4,7 +4,7 @@ The CLI includes an equivalent command `maestral autostart` which will create th
 
 ## systemd integration
 
-Maestral plays nicely with systemd. This means that it will notify systemd of its status while it is running and send log output to the journal. The latter requires the installation of [python-systemd](https://github.com/systemd/python-systemd) which is not a default requirement. If you install Maestral with the systemd option `pip3 install maestral[syslog]`, this dependencies will be automatically installed for you. Note however that it is recommended to install python-systemd from your distribution's package manager:
+Maestral plays nicely with systemd. This means that it will notify systemd of its status while it is running and send log output to the journal. The latter requires the installation of [python-systemd](https://github.com/systemd/python-systemd) which is not a default requirement. If you install Maestral with the syslog option `pip3 install maestral[syslog]`, this dependencies will be automatically installed for you. Note however that it is recommended to install python-systemd from your distribution's package manager:
 
 On Fedora/RHEL/CentOS
 ```
@@ -15,7 +15,9 @@ On Debian/Ubuntu/Mint
 apt-get install python-systemd python3-systemd
 ```
 
-If you prefer to run the Maestral with your own systemd configuration, you can adapt the template below and save it at "~/.config/systemd/user/maestral.service":
+The `maestral autostart` command will try its best to find the path of the Maestral console script, depending on the user’s installation, but it may fail in rare circumstances. In this case, you can follow the instructions below to manually create a systemd service.
+
+To run the Maestral with your own systemd configuration, you can adapt the template below and save it at "~/.config/systemd/user/maestral.service":
 
 ```ini
 [Unit]
@@ -34,6 +36,6 @@ WatchdogSec = 30s
 [Install]
 WantedBy = default.target
 ```
-This configures maestral as a notify service, i.e., systemd will expect it to send period status updates.
+This configures Maestral as a notify service, i.e., systemd will expect it to send periodic status updates.
 
-On your next login, the maestral daemon will be started automatically. To sync a different account, configure it first and use "maestral start --foreground --config-name CONFIG" instead (and rename the service file accordingly).
+On your next login, the Maestral daemon will be started automatically. To sync a different account, configure it first and use "maestral start --foreground --config-name CONFIG" instead (and rename the service file accordingly).
