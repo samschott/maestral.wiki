@@ -41,13 +41,19 @@ Some commands will always work, e.g., `maestral move-dir` and `maestral unlink`,
 
 ## Command groups
 
-Of the above list, `excluded ` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
+Of the above list, `excluded`, `notify` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
 
 The `excluded` command group can be used to view and manage excluded folders:
 ```
 add     Adds a folder to the excluded list and re-syncs.
 list    Lists all excluded folders.
 remove  Removes a folder from the excluded list and re-syncs.
+```
+
+The `notify ` command group can be used to view and manage desktop notification settings:
+```
+level   Gets or sets the level for desktop notifications.
+snooze  Snoozes desktop notifications of file changes for a given number of minutes.
 ```
 
 The `log` command group provides an interface to manage Maestral's log output:
