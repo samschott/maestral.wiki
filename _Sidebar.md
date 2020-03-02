@@ -13,8 +13,9 @@
 
 1. [Multiple Dropbox Accounts](./Multiple-Dropbox-Accounts)
 2. [Excluded Files](./Excluded-Files)
-3. [mignore](./mignore)
-4. [Case-Sensitive File Systems](./Case-sensitive-file-systems)
-5. [Symlinks](./Symlinks)
-6. [Supported Dropbox Locations](./Supported-Dropbox-Locations)
+3. [Selective Sync](./Selective-Sync)
+4. [mignore](./mignore)
+5. [Case-Sensitive File Systems](./Case-sensitive-file-systems)
+6. [Symlinks](./Symlinks)
+7. [Supported Dropbox Locations](./Supported-Dropbox-Locations)
 
