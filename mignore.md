@@ -5,4 +5,4 @@ As of version 0.6.2 (currently in pre-release), Maestral supports excluding loca
 **Warning:** Currently, pattern matching is case sensitive. A pattern `Foo.txt` in mignore will match the file name "Foo.txt" but not "foo.txt". This may change in the stable version since Dropbox itself is case-insensitive. See the note about how Maestral handles [case conflicts](https://github.com/SamSchott/maestral-dropbox/wiki/Case-sensitive-file-systems). 
 
 
-**Warning:** A long list of patterns in mignore may impact performance when modifying a large number of files.
+**Warning:** A long list of patterns in mignore may impact performance when Maestral is indexing a large number of file changes.
