@@ -1,6 +1,6 @@
 The config files are located at `$XDG_CONFIG_HOME/maestral` on Linux and `~/Library/Application Support/maestral` on macOS. Each configuration will get its own INI file with the settings documented below.
 
-You should never edit the config values manually but rather use the corresponding CLI commands or GUI options. This is for two reasons: First, a running instance of Maestral may overwrite manual changes of the config file. Second, some settings require Maestral to perform accompanying actions, e.g., download folders which have been removed from the excluded list, or move the local Dropbox directory, which will not be performed if you edit the file manually.
+You should never edit the config values manually but rather use the corresponding CLI commands or GUI options. This is for two reasons: First, a running instance of Maestral may overwrite manual changes to the config file at any time. Second, changes of some settings require Maestral to perform accompanying actions, e.g., download folders which have been removed from the excluded list or move the local Dropbox directory. Those will not be performed if you edit the file manually.
 
 ```ini
 [main]
