@@ -15,9 +15,9 @@ On Debian/Ubuntu/Mint
 apt-get install python-systemd python3-systemd
 ```
 
-The `maestral autostart` command will try its best to find the path of the Maestral console script, depending on the user’s installation, but it may fail in rare circumstances. In this case, you can follow the instructions below to manually create a systemd service.
+The `maestral autostart` command will try its best to find the path of the Maestral console script, depending on the user’s installation, but it may fail in some circumstances. In this case, you can follow the instructions below to manually create a systemd service.
 
-To run the Maestral with your own systemd configuration, you can adapt the template below and save it at "~/.config/systemd/user/maestral.service":
+To run the Maestral with your own systemd configuration, you can adapt the template below and save it at "~/.config/systemd/user/maestral.service". `/usr/bin/maestral` should be replaced with the path to the command line script, as returned by `which maestral`.
 
 ```ini
 [Unit]
@@ -36,6 +36,6 @@ WatchdogSec = 30s
 [Install]
 WantedBy = default.target
 ```
-This configures Maestral as a notify service, i.e., systemd will expect it to send periodic status updates.
+This configures Maestral as a notify service, i.e., systemd will expect it to send periodic status updates. On your next login, the Maestral daemon will be started automatically.
 
-On your next login, the Maestral daemon will be started automatically. To sync a different account, configure it first and use "maestral start --foreground --config-name CONFIG" instead (and rename the service file accordingly).
+To sync a different account, configure it first and use `maestral start -f -c CONFIG` instead (and rename the service file accordingly).
