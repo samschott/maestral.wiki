@@ -5,19 +5,19 @@ You should never edit the config values manually but rather use the correspondin
 ```ini
 [main]
 
-# the current Dropbox directory
+# The current Dropbox directory
 path = /Users/samschott/Dropbox (Maestral)
 
-# default directory name for config
+# Default directory name for config
 default_dir_name = Dropbox (Maestral)
 
- # list of excluded folders
+ # List of excluded folders
 excluded_folders = ['/test_folder', '/sub/folder'] 
 
-# list of excluded files
+# List of excluded files (currently not supported)
 excluded_files = []
 
-# config file version (not the Maestral version!)
+# Config file version (not the Maestral version!)
 version = 11.0.0
 
 [account]
