@@ -2,7 +2,7 @@ When excluding files or folders with selective sync (`maestral exclude` in the C
 
 As of version 0.6.2 (currently in pre-release), Maestral supports excluding local files from syncing by using a ".mignore" file to specify patterns of file names to be ignored. The ".mignore" file must be saved in the top-level Dropbox folder. It uses the same syntax as [gitignore files](https://git-scm.com/docs/gitignore) and, similar to gitignore, files or folders which are already tracked by Maestral will continue to sync regardless of matching one of the mignore patterns. When a file is excluded by mignore and a file with the same name is created in the cloud, the remote file will be downloaded and included in syncing. If the contents differ, a conflicting copy is created and both the copy and the original file will be included in syncing.
 
-If a local file or folder is move *to* an ignored path, it will be deleted from Dropbox. If it is moved *from* an ignored path to an included one, it will be uploaded to Dropbox.
+If a local file or folder is move *to* an ignored path, it will be deleted from Dropbox. If it is moved *from* an ignored path to an included one, it will be uploaded to Dropbox. Therefore, proceed with caution!
 
 **Warning:** Currently, pattern matching is case sensitive. A pattern `Foo.txt` in mignore will match the file name "Foo.txt" but not "foo.txt". This may change in the stable version since Dropbox itself is case-insensitive. See the note about how Maestral handles [case conflicts](https://github.com/SamSchott/maestral-dropbox/wiki/Case-sensitive-file-systems). 
 
