@@ -4,7 +4,7 @@ As of version 0.6.2 (currently in pre-release), Maestral supports excluding loca
 
 If a local file or folder is move *to* an ignored path, it will be deleted from Dropbox. If it is moved *from* an ignored path to an included one, it will be uploaded to Dropbox. Therefore, proceed with caution!
 
-**Warning:** Currently, pattern matching is case sensitive. A pattern `Foo.txt` in mignore will match the file name "Foo.txt" but not "foo.txt". This may change in the stable version since Dropbox itself is case-insensitive. See the note about how Maestral handles [case conflicts](https://github.com/SamSchott/maestral-dropbox/wiki/Case-sensitive-file-systems). 
+**Warning:** Currently, pattern matching is case sensitive. A pattern `Foo.txt` in mignore will match the file name "Foo.txt" but not "foo.txt". This may change in the stable version since Dropbox itself is case-insensitive. See the note about how Maestral handles [case-sensitive file systems](https://github.com/SamSchott/maestral-dropbox/wiki/Case-sensitive-file-systems). 
 
 
 **Warning:** A long list of patterns in mignore may impact performance when Maestral is indexing a large number of file changes.
