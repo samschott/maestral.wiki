@@ -39,6 +39,12 @@ Help on a specific command is available through `maestral COMMAND --help` and wi
 
 Some commands will always work, e.g., `maestral move-dir` and `maestral unlink`, but some require a running Maestral daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
 
+When commands show paths relative to your Dropbox folder in their output, those paths may be in lower case. This is because Dropbox itself is case-insensitive and Maestral internally converts Dropbox paths to lower case.
+
+## file-status
+
+The `maestral file-status` command takes an absolute path to a local file as input and returns its sync status. The return value will be either of `unwatched`, `uploading`, `downloading`, `error` or `up to date`. If Maestral is not running or paused, this command will always return `unwatched`. This command could be used for instance to write a plugin which shows the sync status as overlay icons in a file manager.
+
 ## Command groups
 
 Of the above list, `excluded`, `notify` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
