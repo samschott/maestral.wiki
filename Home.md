@@ -12,17 +12,15 @@ Finally, since Maestral is not an official Dropbox App but just a third-party ap
 
 ## Installation
 
-A binary is provided for macOS High Sierra and higher and can be downloaded from the Releases tab. On other platforms, download and install the Python package from PyPI:
+A binary is provided for macOS High Sierra and higher and can be downloaded from the [releases](https://github.com/SamSchott/maestral-dropbox/releases) tab. On other platforms, you can download and install the Python package from PyPI:
 ```console
 $ python3 -m pip install --upgrade maestral
 ```
-`pip` will automatically install all dependencies that are required to run Maestral form the command line. If you intend to use the graphical user interface, you also need to install PyQt5, either from PyPI or from your platform's package manager.
-
-For the Maestral daemon to integrate with systemd, please install the systemd extra:
+`pip` will automatically install all dependencies that are required to run Maestral form the command line. If you intend to use the graphical user interface, you will need to install maestral with the gui extra:
 ```console
-$ python3 -m pip install --upgrade maestral[systemd]
+$ python3 -m pip install --upgrade maestral[gui]
 ```
-Details on systemd integration are given [here](https://github.com/SamSchott/maestral-dropbox/wiki/Systemd-Integration).
+This will currently install `maestral-qt`, a PyQt5 based user interface. A native user interface `maestral-cocoa` for macOS is in preparation.
 
 ## Getting started
 
