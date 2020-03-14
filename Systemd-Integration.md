@@ -22,20 +22,20 @@ To run the Maestral with your own systemd configuration, you can adapt the templ
 ```ini
 [Unit]
 Description = Maestral daemon
-Documentation = "https://github.com/SamSchott/maestral-dropbox/wiki"
+Documentation = https://github.com/SamSchott/maestral-dropbox/wiki
 
 [Service]
 Type = notify
 NotifyAccess = exec
 ExecStart = /usr/bin/maestral start -f
 ExecStop = /usr/bin/maestral stop
-RestartSec = 1
-Restart = on-failure
+ExecStopPost=/usr/bin/env bash -c "if [ ${SERVICE_RESULT}!='success' ];\
+then notify-send Maestral 'Daemon failed'; fi"
 WatchdogSec = 30s
 
 [Install]
 WantedBy = default.target
 ```
-This configures Maestral as a notify service, i.e., systemd will expect it to send periodic status updates. On your next login, the Maestral daemon will be started automatically.
+This configures Maestral as a notify service, i.e., systemd will expect it to send periodic status updates. On your next login, the Maestral daemon will be started automatically. The command given for `ExecStopPost` will send a notification when Maestral crashes (during startup or later).
 
 To sync a different account, configure it first and use `maestral start -f -c CONFIG` instead (and rename the service file accordingly).
