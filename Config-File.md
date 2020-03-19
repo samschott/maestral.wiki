@@ -1,6 +1,8 @@
-The config files are located at `$XDG_CONFIG_HOME/maestral` on Linux and `~/Library/Application Support/maestral` on macOS. Each configuration will get its own INI file with the settings documented below.
+The config files are located at `$XDG_CONFIG_HOME/maestral` on Linux (typically `~/.config/maestral`) and `~/Library/Application Support/maestral` on macOS. Each configuration will get its own INI file with the settings documented below.
 
-You should never edit the config values manually but rather use the corresponding CLI commands or GUI options. This is for two reasons: First, a running instance of Maestral may overwrite manual changes to the config file at any time. Second, changes of some settings require Maestral to perform accompanying actions, e.g., download folders which have been removed from the excluded list or move the local Dropbox directory. Those will not be performed if you edit the file manually.
+You should never edit the config values in the sections `main` and `account` manually but rather use the corresponding CLI commands or GUI options. This is because changes of these settings require Maestral to perform accompanying actions, e.g., download folders which have been removed from the excluded list or move the local Dropbox directory. Those will not be performed if you edit the options manually.
+
+Changes to the other sections may be performed manually but will only take effect once you restart Maestral. Any changes may be overwritten while Maestral is running if you modify the config file through the CLI or GUI. It therefore recommended to stop the daemon before editing the accompanying config file.
 
 ```ini
 [main]
@@ -11,14 +13,11 @@ path = /Users/samschott/Dropbox (Maestral)
 # Default directory name for config
 default_dir_name = Dropbox (Maestral)
 
- # List of excluded folders
-excluded_folders = ['/test_folder', '/sub/folder'] 
-
-# List of excluded files (currently not supported)
-excluded_files = []
+ # List of excluded files and folders
+excluded_items = ['/test_folder', '/sub/folder'] 
 
 # Config file version (not the Maestral version!)
-version = 11.0.0
+version = 12.0.0
 
 [account]
 
@@ -47,4 +46,11 @@ update_notification_interval = 604800
 
 # Enable or disable automatic error reports
 analytics = True
+
+[sync]
+# Interval in sec to perform a full reindexing
+reindex_interval = 604800
+# Maximum CPU usage per core
+max_cpu_percent = 20.0
+
 ```
