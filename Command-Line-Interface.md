@@ -41,13 +41,9 @@ Some commands will always work, e.g., `maestral move-dir` and `maestral unlink`,
 
 When a command shows paths relative to your Dropbox folder in its output, those paths may be in lower case. This is because Dropbox itself is case-insensitive and Maestral internally converts Dropbox paths to lower case. Formatting of path output may change in the future.
 
-## file-status
-
-The `maestral file-status` command takes an absolute path to a local file as input and returns its sync status. The return value will be either of `unwatched`, `uploading`, `downloading`, `error` or `up to date`. If Maestral is not running or paused, this command will always return `unwatched`. This command could be used for instance to write a plugin which shows the sync status as overlay icons in a file manager.
-
 ## Command groups
 
-Of the above list, `excluded`, `notify` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
+Of the above commands, `excluded`, `notify` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
 
 The `excluded` command group can be used to view and manage excluded folders:
 ```
@@ -56,7 +52,7 @@ list    Lists all excluded folders.
 remove  Removes a folder from the excluded list and re-syncs.
 ```
 
-The `notify ` command group can be used to view and manage desktop notification settings:
+The `notify` command group can be used to view and manage desktop notification settings:
 ```
 level   Gets or sets the level for desktop notifications.
 snooze  Snoozes desktop notifications of file changes for a given number of minutes.
@@ -68,4 +64,8 @@ clear  Clears Maestral's log file.
 level  Gets or sets the log level.
 show   Prints Maestral's logs to the console.
 ```
-Changes to the log level will immediately affect a running Maestral instance. This functionality is currently only available through the CLI. 
+Changes to the log level will immediately affect a running Maestral instance. This functionality is currently only available through the CLI.
+
+## file-status
+
+The `maestral file-status` command takes an absolute path to a local file as input and returns its sync status. The return value will be either of `unwatched`, `uploading`, `downloading`, `error` or `up to date`. If syncing is paused or Maestral is not running, this command will always return `unwatched`. This command could be used to write a plugin which shows the sync status as overlay icons in a file manager.
