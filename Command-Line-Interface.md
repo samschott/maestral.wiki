@@ -39,7 +39,7 @@ Help on a specific command is available through `maestral COMMAND --help` and wi
 
 Some commands will always work, e.g., `maestral move-dir` and `maestral unlink`, but some require a running Maestral daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
 
-When a command shows paths relative to your Dropbox folder in its output, those paths may be in lower case. This is because Dropbox itself is case-insensitive and Maestral internally converts Dropbox paths to lower case. Formatting of paths may change in the future.
+When a command shows paths relative to your Dropbox folder in its output, those paths may be in lower case. This is because Dropbox itself is case-insensitive and Maestral internally converts Dropbox paths to lower case. Formatting of path output may change in the future.
 
 ## file-status
 
