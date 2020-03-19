@@ -1,6 +1,6 @@
 File syncing should happen in the background and should require as little user interaction as possible. To simplify this, the GUI includes an option to automatically start on login. On macOS, this will create an appropriate launchd service which will show up as a "Login item" in System Preferences. On Linux, this will create an appropriate ".desktop" entry.
 
-The CLI includes an equivalent command `maestral autostart` which will create the appropriate systemd (Linux) or launchd (macOS) entry to start the Maestral daemon with the selected config on login. If used together with the GUI's "Start on login" option, the GUI will simply attach itself to the already started daemon.
+The CLI includes an equivalent command `maestral autostart` which will create the appropriate systemd (Linux) or launchd (macOS) entry to start the Maestral daemon with the selected config on login. If used together with the GUI's "Start on login" option, the GUI will simply attach itself to the started daemon.
 
 ## systemd integration
 
