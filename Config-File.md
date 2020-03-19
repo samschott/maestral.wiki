@@ -48,6 +48,7 @@ update_notification_interval = 604800
 analytics = True
 
 [sync]
+
 # Interval in sec to perform a full reindexing
 reindex_interval = 604800
 # Maximum CPU usage per core
