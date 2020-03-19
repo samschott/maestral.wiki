@@ -1,6 +1,6 @@
 When excluding files or folders with selective sync (`maestral exclude` in the CLI), they will be removed from the local folder and kept in the cloud only. However, there also is a valid use case for excluding files from syncing which exist only in the local Dropbox directory and not in the cloud. Those could be for instance build artefacts or system files which Maestral does not already exclude by default. 
 
-As of version 0.6.2 (currently in pre-release), Maestral supports excluding local files from syncing by using a ".mignore" file to specify patterns of file names to be ignored. The ".mignore" file must be saved in the top-level Dropbox folder. It uses the same syntax as [gitignore files](https://git-scm.com/docs/gitignore) and tries to adhere to the same paradigms:
+As of version 0.6.2, Maestral supports excluding local files from syncing by using a ".mignore" file to specify patterns of file names to be ignored. The ".mignore" file must be saved in the top-level Dropbox folder. It uses the same syntax as [gitignore files](https://git-scm.com/docs/gitignore) and tries to adhere to the same paradigms:
 
 - If you add a pattern to mignore, it will apply to new files and folder only. Items which are synced will continue syncing.
 - If you remove a pattern from mignore, you will need to pause and resume syncing to index any newly included items. This will change in the future.
