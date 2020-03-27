@@ -1,4 +1,4 @@
-The Maestral GUI defaults to creating a new folder named 'Dropbox (Maestral)' in your home directory, even if you have an old 'Dropbox' folder from the official client. This avoids conflicts which arise when two clients try to sync the same folder concurrently. If you would like to continue using a folder which has been previously synced by the official client, you will need to rename this folder to 'Dropbox (Maestral)' before setting up Maestral and then choose to merge its content with your Dropbox. Alternatively,  you can run the initial setup using the command line interface which allows you to choose the folder name.
+The Maestral GUI defaults to creating a new folder named 'Dropbox (Maestral)' in your home directory, even if you have an old 'Dropbox' folder from the official client. This avoids conflicts which arise when two clients try to sync the same folder concurrently. If you would like to continue using a folder which has been previously synced by the official client, you will need to rename this folder to 'Dropbox (Maestral)' before setting up Maestral and then choose to merge its content with your Dropbox. Alternatively,  you can run the initial setup using the command line interface which allows you to choose the old folder name. If you choose to merge an existing folder, Maestral will index and compare its content with Dropbox to avoid unnecessary downloads of files which already exist locally.
 
 ## Command line
 
@@ -14,7 +14,6 @@ Then, give a location for you local Dropbox folder. A reasonable default will be
 ```
 Please give Dropbox folder location or press enter for default [~/Dropbox (Maestral)]:
 ```
-If the given folder already exists on your hard drive, you can either replace it or merge its content with your Dropbox. The second option will avoid unnecessary downloads of files which already exist locally.
 
 Finally, select which top-level folders you would like to exclude form syncing:
 ```
