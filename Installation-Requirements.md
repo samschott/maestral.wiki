@@ -52,7 +52,7 @@ Now Maestral is ready to be installed (well, kind of). _If you have a Raspberry 
 python3.6 -m pip install --upgrade maestral[gui]
 ```
 
-Building `PyQt5` should take _a couple of hours_ so feel free let it run and do something else in the meantime. If the build keeps failing for low memory, you might need to temporary disable some services running in the background (like webserver, squid, etc).
+Building `PyQt5` should take _a couple of hours_ so feel free let it run and do something else in the meantime. If the build keeps failing for low memory, you might need to temporary stop some services running in the background (like webserver, squid, etc).
 After everything is finished successfully, run the `raspi-config` again and change the GUI option back to the last one (or the 3rd if you don't want it to autologin). Reboot and enjoy your Maestral installation!
 
 If you want it to run on startup, first make an executable sh file containing `maestral gui`. Then edit `/home/pi/.config/lxsession/LXDE-pi/autostart` and add to a new line @ followed by the sh file path.
