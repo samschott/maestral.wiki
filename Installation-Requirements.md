@@ -7,7 +7,7 @@ Maestral may also run on other platforms (apart from Windows). If you manage to 
 
 ## GUI
 
-The GUI is provided a separate package `maestral-qt` and a native Cocoa GUI for macOS is in development (`maestral-cocoa`). The current GUI requires PyQt 5.9 or higher. For a consistent user interface and dark-mode support on macOS, you will need PyQt5 5.12 or higher.
+The GUI is provided a separate package `maestral-qt` and a native Cocoa GUI for macOS is in development (`maestral-cocoa`). The current GUI requires PyQt 5.9 or higher. While the GUI will run with Qt 5.9, support of some platform features such as high-dpi scaling will be limited. Qt 5.12 or higher is recommended for newer platforms.
 
 
 To install the GUI, you can either specify the gui extra when install Maestral
