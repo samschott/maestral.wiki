@@ -65,11 +65,11 @@ $ python3 -m pip install --upgrade maestral[syslog]
 ```
 Note however that a pip installation will build python-systemd from source and requires gcc, systemd headers and python headers and may therefore fail on some systems. It is recommended to install python-systemd from your distribution's package manager instead:
 
-On Fedora/RHEL/CentOS
+On Fedora/RHEL/CentOS:
 ```
 dnf install python3-systemd
 ```
-On Debian/Ubuntu/Mint
+On Debian/Ubuntu/Mint:
 ```
 apt-get install python3-systemd
 ```
