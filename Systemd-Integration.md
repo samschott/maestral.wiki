@@ -4,15 +4,15 @@ The CLI includes an equivalent command `maestral autostart` which will create th
 
 ## systemd integration
 
-Maestral plays nicely with systemd. This means that it will notify systemd of its status while it is running and send log output to the journal. The latter requires the installation of [python-systemd](https://github.com/systemd/python-systemd) which is not a default requirement. If you install Maestral with the syslog option `pip3 install maestral[syslog]`, this dependencies will be automatically installed for you. Note however that it is recommended to install python-systemd from your distribution's package manager:
+Maestral plays nicely with systemd. This means that it will notify systemd of its status while it is running and send log output to the journal. The latter requires the installation of [python-systemd](https://github.com/systemd/python-systemd) which is not a default requirement. If you install Maestral with the syslog option `pip3 install maestral[syslog]`, this dependency will be automatically installed for you. Note however that a pip installation will build python-systemd from source and requires gcc, systemd headers and python headers and may therefore fail on some systems. It is therefore recommended to install python-systemd from your distribution's package manager:
 
 On Fedora/RHEL/CentOS
 ```
-dnf install python-systemd python3-systemd
+dnf install python3-systemd
 ```
 On Debian/Ubuntu/Mint
 ```
-apt-get install python-systemd python3-systemd
+apt-get install python3-systemd
 ```
 
 The `maestral autostart` command will try its best to find the path of the Maestral console script, depending on the user’s installation, but it may fail in some circumstances. In this case, you can follow the instructions below to manually create a systemd service.
