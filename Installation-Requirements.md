@@ -61,4 +61,4 @@ python3.6 -m pip install --upgrade maestral[gui]
 Building `PyQt5` may take _a couple of hours_. If the build keeps failing for low memory, you might need to temporary stop some services running in the background (like webserver, squid, etc).
 After everything is finished successfully, run the `raspi-config` again, reboot and enjoy your Maestral installation!
 
-If you want it to run on startup, first make an executable sh file containing `maestral gui`. Then edit `/home/pi/.config/lxsession/LXDE-pi/autostart` and add to a new line @ followed by the sh file path.
+Currently, the "Start on login" option of the GUI does not support the Raspbian Desktop. If you want the GUI to run on startup, first make an executable sh file containing `maestral gui`. Then edit `/home/pi/.config/lxsession/LXDE-pi/autostart` and add to a new line @ followed by the sh file path.
