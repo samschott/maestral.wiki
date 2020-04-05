@@ -57,23 +57,22 @@ After everything is finished successfully, run the `raspi-config` again and chan
 
 If you want it to run on startup, first make an executable sh file containing `maestral gui`. Then edit `/home/pi/.config/lxsession/LXDE-pi/autostart` and add to a new line @ followed by the sh file path.
 
-## systemd integration
+## systemd journal support
 
-Maestral also facilitates integration with systemd, by notifying systemd when it has been successfully started or is about to shut down, by sending status notifications to systemd and by logging to its journal. Logging to the journal requires [python-systemd](https://github.com/systemd/python-systemd) which is currently not a dependency but will be installed when specifying the 'syslog' extra in the installation command:
+Logging to the systemd journal requires [python-systemd](https://github.com/systemd/python-systemd) which is currently not a dependency but will be installed when specifying the 'syslog' extra in the installation command:
 ```
 $ python3 -m pip install --upgrade maestral[syslog]
 ```
-However, `python-systemd` may require additional system packages to function properly and a simple pip-install may be insufficient. It is therefore recommended to install it through your distribution's package manager instead:
+Note however that a pip installation will build python-systemd from source and requires gcc, systemd headers and python headers and may therefore fail on some systems. It is recommended to install python-systemd from your distribution's package manager instead:
 
 On Fedora/RHEL/CentOS
 ```
-dnf install python-systemd python3-systemd
+dnf install python3-systemd
 ```
 On Debian/Ubuntu/Mint
 ```
-apt-get install python-systemd python3-systemd
+apt-get install python3-systemd
 ```
-
 
 ## App bundle
 
