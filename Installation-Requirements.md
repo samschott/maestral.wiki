@@ -22,10 +22,10 @@ Since the GUI is a system tray / menu bar app, it does require a desktop environ
 
 The GUI is regularly tested on the platforms which I have access to:
 
-* macOS Mojave
+* macOS Catalina
 * Ubuntu 18.04 LTS “Bionic Beaver”
-* CentOS 6
-* Fedora 29
+* CentOS
+* Fedora
 * Raspbian on Raspberry Pi 3B+
 
 ## GUI on Raspberry Pi
