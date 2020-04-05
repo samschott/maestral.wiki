@@ -53,12 +53,12 @@ The application bundle, available from the [Releases](https://github.com/SamScho
 
 Maestral has been shown to run on Raspberry Pi but requires at least Python 3.6 while, as of this writing, Raspbian comes preinstalled with versions 2.7 and 3.5. You will therefore need to build Python 3.6 yourself. Build instructions can be found for example [here](https://medium.com/@isma3il/install-python-3-6-or-3-7-and-pip-on-raspberry-pi-85e657aadb1e).
 
-Now Maestral is ready to be installed (well, kind of). _If you have a Raspberry Pi 4 feel free to skip this._ While installing Maestral, a dependency called `PyQt5` is needed, and (for the time being) there is no pre-built wheel for arm64 so it has to be built. But due to the low amount of memory Raspberry Pi has, the build fails. So what you have to do is temporary disable the Desktop GUI. To do that, run `sudo raspi-config`, select `Boot Options`, `Desktop/CLI` and then choose the second option. After rebooting the system, you should have enough memory to build `PyQt5`. So just run
+If you would like to use the GUI, you will also need to build PyQt5 since (for the time being) there is no pre-built wheel for arm64. Due to the low amount of memory on a Pi 3, the build will fail unless you temporary disable the Desktop GUI. To do that, run `sudo raspi-config`, select `Boot Options`, `Desktop/CLI` and then choose the second option. After rebooting the system, you should have enough memory to build `PyQt5`. So just run
 ```
 python3.6 -m pip install --upgrade maestral[gui]
 ```
 
-Building `PyQt5` should take _a couple of hours_ so feel free let it run and do something else in the meantime. If the build keeps failing for low memory, you might need to temporary stop some services running in the background (like webserver, squid, etc).
-After everything is finished successfully, run the `raspi-config` again and change the GUI option back to the last one (or the 3rd if you don't want it to autologin). Reboot and enjoy your Maestral installation!
+Building `PyQt5` may take _a couple of hours_. If the build keeps failing for low memory, you might need to temporary stop some services running in the background (like webserver, squid, etc).
+After everything is finished successfully, run the `raspi-config` again, reboot and enjoy your Maestral installation!
 
 If you want it to run on startup, first make an executable sh file containing `maestral gui`. Then edit `/home/pi/.config/lxsession/LXDE-pi/autostart` and add to a new line @ followed by the sh file path.
