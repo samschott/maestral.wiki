@@ -14,6 +14,7 @@ The following system files will be ignored by Maestral, following the behaviour 
 * .dropbox.attr
 * .maestral
 * .dropbox
+* .dropbox.cache
 
 #### Temporary files
 
