@@ -12,7 +12,7 @@
 ## Syncing
 
 1. [Multiple Dropbox Accounts](./Multiple-Dropbox-Accounts)
-2. [Excluded Files](./Excluded-Files)
+2. [Excluded Files and Sync Issues](./Excluded-Files)
 3. [Selective Sync](./Selective-Sync)
 4. [mignore](./mignore)
 5. [Case-Sensitive File Systems](./Case-sensitive-file-systems)
