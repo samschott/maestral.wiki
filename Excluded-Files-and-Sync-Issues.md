@@ -1,3 +1,5 @@
+Generally, the same limitations as outlined in this Dropbox [support article](https://help.dropbox.com/installs-integrations/sync-uploads/files-not-syncing) apply, with additional constraints depending on your local file system.
+
 ## Ignored files
 
 The following system files will be ignored by Maestral, following the behaviour of the official Dropbox client:
@@ -11,10 +13,10 @@ The following system files will be ignored by Maestral, following the behaviour 
 
 #### Maestral or Dropbox config files
 
-* .dropbox.attr
 * .maestral
 * .dropbox
 * .dropbox.cache
+* .dropbox.attr
 
 #### Temporary files
 
@@ -54,4 +56,3 @@ Files that contain the following characters may not be synced to your Windows ma
 * ? (question mark)
 * \* (asterisk)
 * . (period) or a space at the end of a file or folder name
-
