@@ -1,4 +1,4 @@
-Generally, the same limitations as outlined in this Dropbox [support article](https://help.dropbox.com/installs-integrations/sync-uploads/files-not-syncing) apply, with additional constraints depending on your local file system.
+Generally, the same limitations as outlined in this Dropbox [support article](https://help.dropbox.com/installs-integrations/sync-uploads/files-not-syncing) apply with additional constraints depending on your local file system. In addition, Maestral cannot download DMCA protected files from Dropbox servers, this is a limitation of the public Dropbox API.
 
 ## Ignored files
 
