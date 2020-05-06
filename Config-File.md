@@ -2,7 +2,7 @@ The config files are located at `$XDG_CONFIG_HOME/maestral` on Linux (typically 
 
 You should never edit the config values in the sections `main` and `account` manually but rather use the corresponding CLI commands or GUI options. This is because changes of these settings require Maestral to perform accompanying actions, e.g., download folders which have been removed from the excluded list or move the local Dropbox directory. Those will not be performed if you edit the options manually.
 
-Changes to the other sections may be performed manually but will only take effect once you restart Maestral. Any changes may be overwritten while Maestral is running if you modify the config file through the CLI or GUI. It therefore recommended to stop the daemon before editing the accompanying config file.
+Changes to the other sections may be performed manually but will only take effect once you restart Maestral. Any changes may be overwritten while Maestral is running if you modify the config file through the CLI or GUI. It is therefore recommended to stop the daemon before editing the accompanying config file.
 
 ```ini
 [main]
