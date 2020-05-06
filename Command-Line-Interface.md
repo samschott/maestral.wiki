@@ -1,6 +1,6 @@
 ## Overview
 
-You can get an overview over all available commands by just typing `maestral` or `maestral --help` in the command line:
+You can get an overview of all available commands by running `maestral` or `maestral --help` in the command line:
 
 ```
 Usage: maestral [OPTIONS] COMMAND [ARGS]...
@@ -12,7 +12,7 @@ Options:
 
 Commands:
   gui            Runs Maestral with a GUI.
-  start          Starts the Maestral as a daemon.
+  start          Starts the Maestral daemon.
   stop           Stops the Maestral daemon.
   restart        Restarts the Maestral daemon.
   autostart      Start the maestral daemon on log-in.
@@ -45,25 +45,29 @@ When a command shows paths relative to your Dropbox folder in its output, those 
 
 Of the above commands, `excluded`, `notify` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
 
-The `excluded` command group can be used to view and manage excluded folders:
+The `excluded` command group can be used to view and manage excluded files and folders:
+
 ```
-add     Adds a folder to the excluded list and re-syncs.
-list    Lists all excluded folders.
-remove  Removes a folder from the excluded list and re-syncs.
+add     Adds an item to the excluded list and re-syncs.
+list    Lists all excluded items.
+remove  Removes an item from the excluded list and re-syncs.
 ```
 
 The `notify` command group can be used to view and manage desktop notification settings:
+
 ```
 level   Gets or sets the level for desktop notifications.
 snooze  Snoozes desktop notifications of file changes for a given number of minutes.
 ```
 
 The `log` command group provides an interface to manage Maestral's log output:
+
 ```
 clear  Clears Maestral's log file.
 level  Gets or sets the log level.
 show   Prints Maestral's logs to the console.
 ```
+
 Changes to the log level will immediately affect a running Maestral instance. This functionality is currently only available through the CLI.
 
 ## file-status
