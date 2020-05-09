@@ -4,7 +4,7 @@ As of version 0.6.2, Maestral supports excluding local files from syncing by usi
 
 - If you add a pattern to mignore, it will apply to new files and folder only. Items which are synced will continue syncing.
 - If you remove a pattern from mignore, you will need to pause and resume syncing to index any newly included items. This will change in the future.
-- If a local file or folder is move to an ignored path, it will be deleted from Dropbox.
+- If a local file or folder is moved to an ignored path, it will be deleted from Dropbox.
 - If an item is moved from an ignored path to an included one, it will be uploaded to Dropbox.
 - When a file is excluded by mignore and a file with the same name is created in the cloud, the remote file will be downloaded and included in syncing. If the content differs from the local file content, a conflicting copy is created and both the copy and the original file will be included in syncing.
 
