@@ -37,8 +37,8 @@ Link Maestral:
 
 Choose your Dropbox folder location:
 
-<img src="https://raw.github.com/SamSchott/maestral-dropbox/develop/screenshots/setup_2_fodler.png" width="500"/>
+<img src="https://raw.github.com/SamSchott/maestral-dropbox/develop/screenshots/setup_2_folder.png" width="500"/>
 
 Choose which folders to sync:
 
-<img src="https://raw.github.com/SamSchott/maestral-dropbox/develop/screenshots/setup_3_exclude.png" width="500"/>
+<img src="https://raw.github.com/SamSchott/maestral-dropbox/develop/screenshots/setup_3_selective_sync.png" width="500"/>
