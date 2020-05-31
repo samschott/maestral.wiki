@@ -72,4 +72,4 @@ Changes to the log level will immediately affect a running Maestral instance. Th
 
 ## file-status
 
-The `maestral file-status` command takes an absolute path to a local file as input and returns its sync status. The return value will be either of `unwatched`, `uploading`, `downloading`, `error` or `up to date`. If syncing is paused or Maestral is not running, this command will always return `unwatched`. This command could be used to write a plugin which shows the sync status as overlay icons in a file manager.
+The `maestral file-status` command takes an absolute path to a local file as input and returns its sync status. The return value will be either `unwatched`, `uploading`, `downloading`, `error` or `up to date`. If syncing is paused or Maestral is not running, this command will always return `unwatched`. This command can be used to write a plugin which shows the sync status as overlay icons in a file manager.
