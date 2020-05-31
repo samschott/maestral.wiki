@@ -1,6 +1,6 @@
 ## Overview
 
-You can get an overview of all available commands by running `maestral` or `maestral --help` in the command line:
+You can get an overview of all available commands by running `maestral -ħ ` or `maestral --help` in the command line:
 
 ```
 Usage: maestral [OPTIONS] COMMAND [ARGS]...
