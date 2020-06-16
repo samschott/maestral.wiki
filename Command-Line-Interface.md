@@ -5,39 +5,41 @@ You can get an overview of all available commands by running `maestral -h` or `m
 ```
 Usage: maestral [OPTIONS] COMMAND [ARGS]...
 
-  Maestral Dropbox Client for Linux and macOS.
+  Maestral Dropbox client for Linux and macOS.
 
 Options:
-  --help  Show this message and exit.
+  -h, --help  Show this message and exit.
 
 Commands:
   gui            Runs Maestral with a GUI.
   start          Starts the Maestral daemon.
   stop           Stops the Maestral daemon.
   restart        Restarts the Maestral daemon.
-  autostart      Start the maestral daemon on log-in.
+  autostart      Automatically start the maestral daemon on log-in.
   pause          Pauses syncing.
   resume         Resumes syncing.
   status         Returns the current status of the Maestral daemon.
   file-status    Returns the current sync status of a given file or folder.
   activity       Live view of all items being synced.
+  ls             Lists contents of a Dropbox directory.
   link           Links Maestral with your Dropbox account.
   unlink         Unlinks your Dropbox account.
-  move-dir       Change the location of your Dropbox folder.
+  move-dir       Change the location of your local Dropbox folder.
   excluded       View and manage excluded folders.
   rebuild-index  Rebuilds Maestral's index.
+  revs           Lists old revisions of a file.
+  restore        Restores an old revision of a file to the given path.
   configs        Lists all configured Dropbox accounts.
   notify         Manage Desktop notifications.
-  analytics      Enables or disables sharing error reports.
   log            View and manage Maestral's log.
-  account-info   Prints your Dropbox account information.
+  analytics      Enables or disables sharing of error reports.
+  account-info   Shows your Dropbox account information.
   about          Returns the version number and other information.
-  ls             Lists contents of a Dropbox directory.
 ```
 
 Help on a specific command is available through `maestral COMMAND --help` and will list allowed arguments and options.
 
-Some commands will always work, e.g., `maestral move-dir` and `maestral unlink`, but some require a running Maestral daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
+Some commands will always work, e.g., `maestral move-dir` and `maestral unlink`, but some require a running daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
 
 When a command shows paths relative to your Dropbox folder in its output, those paths may be in lower case. This is because Dropbox itself is case-insensitive and Maestral internally converts Dropbox paths to lower case. Formatting of path output may change in the future.
 
