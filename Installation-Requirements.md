@@ -7,7 +7,7 @@ Maestral may also run on other platforms (apart from Windows). If you manage to 
 
 ## GUI
 
-The GUI is provided a separate package `maestral-qt` and a native Cocoa GUI for macOS is in development (`maestral-cocoa`). The current GUI requires PyQt 5.9 or higher. While the GUI will run with Qt 5.9, support of some platform features such as high-dpi scaling will be limited. Qt 5.12 or higher is recommended for newer platforms.
+The GUI is provided by separate packages `maestral-qt` for Linux and `maestral-cocoa` for macOS. The Linux GUI requires PyQt 5.9 or higher. While the GUI will run with Qt 5.9, support of some platform features such as high-dpi scaling will be limited. Qt 5.12 or higher is recommended for newer platforms.
 
 
 To install the GUI, you can either specify the gui extra when install Maestral
@@ -16,16 +16,15 @@ To install the GUI, you can either specify the gui extra when install Maestral
 $ python3 -m pip install --upgrade maestral[gui]
 ```
 
-or directly pip-install `maestral-qt`.
+or directly pip-install `maestral-qt` / `maestral-cocoa `.
 
 Since the GUI is a system tray / menu bar app, it does require a desktop environment with a system tray. This is no longer the case in Gnome 2.6+, although Ubuntu ships with its own system tray extension. For Gnome desktop environments that do not provide a system tray, the [gnome-shell-extension-appindicator](https://github.com/ubuntu/gnome-shell-extension-appindicator) is recommended.
 
 The GUI is regularly tested on the platforms which I have access to:
 
-* macOS Catalina
-* Ubuntu 18.04 LTS “Bionic Beaver”
-* CentOS
-* Fedora
+* macOS 10.14 Mojave and macOS 11 Big Sur
+* Ubuntu 20.04
+* CentOS 6
 * Raspbian on Raspberry Pi 3B+
 
 ## systemd journal support
