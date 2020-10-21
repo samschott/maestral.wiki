@@ -51,6 +51,7 @@ analytics = False
 
 # Interval in sec to perform a full reindexing
 reindex_interval = 604800
+
 # Maximum CPU usage per core
 max_cpu_percent = 20.0
 
