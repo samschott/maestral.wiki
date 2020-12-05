@@ -2,28 +2,9 @@ The Maestral GUI defaults to creating a new folder named 'Dropbox (Maestral)' in
 
 ## Command line
 
-When running Maestral for the first time from the command line, it will guide you through the initial setup. First, link your Dropbox account by following the provided link to retrieve your authorization token:
+When running Maestral for the first time from the command line, it will guide you through the initial setup to link your Dropbox account, give a location for you local Dropbox folder, and select which top-level folders you would like to exclude from syncing:
 
-```
-1. Go to: https://www.dropbox.com/oauth2/authorize? ...
-2. Click "Allow" (you might have to log in first).
-3. Copy the authorization token.
-Enter the authorization token here:
-```
-
-Then, give a location for you local Dropbox folder. A reasonable default will be provided:
-
-```
-Please give Dropbox folder location or press enter for default [~/Dropbox (Maestral)]:
-```
-
-Finally, select which top-level folders you would like to exclude from syncing:
-
-```
-Exclude '/Photos' from sync? [y/N]: N
-Exclude '/Work documents' from sync? [y/N]: N
-...
-```
+<img src="https://github.com/SamSchott/maestral/blob/develop/screenshots/command-line.gif"/>
 
 You can add other files or folders manually later, by running ``maestral excluded add`` and see which items are currently excluded with ``maestral excluded list``.
 
