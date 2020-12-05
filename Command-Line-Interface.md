@@ -5,36 +5,43 @@ You can get an overview of all available commands by running `maestral -h` or `m
 ```
 Usage: maestral [OPTIONS] COMMAND [ARGS]...
 
-  Maestral Dropbox client for Linux and macOS.
+  Dropbox client for Linux and macOS.
 
 Options:
-  -h, --help  Show this message and exit.
+  -V, --version  Show version and exit.
+  -h, --help     Show this message and exit.
 
-Commands:
-  gui            Runs Maestral with a GUI.
-  start          Starts the Maestral daemon.
-  stop           Stops the Maestral daemon.
-  restart        Restarts the Maestral daemon.
-  autostart      Automatically start the maestral daemon on log-in.
-  pause          Pauses syncing.
-  resume         Resumes syncing.
-  status         Returns the current status of the Maestral daemon.
-  file-status    Returns the current sync status of a given file or folder.
-  activity       Live view of all items being synced.
-  ls             Lists contents of a Dropbox directory.
-  link           Links Maestral with your Dropbox account.
+Core Commands:
+  start          Start the sync daemon.
+  stop           Stop the sync daemon.
+  restart        Restart the sync daemon.
+  gui            Run the GUI if installed.
+  pause          Pause syncing.
+  resume         Resume syncing.
+  link           Link with a Dropbox account.
   unlink         Unlinks your Dropbox account.
-  move-dir       Change the location of your local Dropbox folder.
+
+Information:
+  status         Show the status of the daemon.
+  file-status    Show the sync status of a local file or folder.
+  activity       Live view of all items being synced.
+  history        Show recently changed or added files.
+  ls             List contents of a Dropbox directory.
+  account-info   Show linked Dropbox account information.
+  configs        List all configured Dropbox accounts.
+  about          Return the version number and other information.
+
+Settings:
+  autostart      Automatically start the sync daemon on login.
   excluded       View and manage excluded folders.
-  rebuild-index  Rebuilds Maestral's index.
-  revs           Lists old revisions of a file.
-  restore        Restores an old revision of a file to the given path.
-  configs        Lists all configured Dropbox accounts.
-  notify         Manage Desktop notifications.
-  log            View and manage Maestral's log.
-  analytics      Enables or disables sharing of error reports.
-  account-info   Shows your Dropbox account information.
-  about          Returns the version number and other information.
+  notify         Manage desktop notifications.
+  analytics      Enable or disables sharing of error reports.
+
+Maintenance:
+  move-dir       Move the local Dropbox folder.
+  rebuild-index  Rebuild the sync index.
+  restore        Restore a previous version of a file.
+  log            View and manage the log.
 ```
 
 Help on a specific command is available through `maestral COMMAND --help` and will list allowed arguments and options.
