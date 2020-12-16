@@ -1,6 +1,6 @@
 ## Basic
 
-* Mac OS X or Linux 2.6+
+* Mac OS X Mojave or higher or Linux 2.6 or higher
 * Python 3.6 or higher
 
 Maestral may also run on other platforms (apart from Windows). If you manage to run Maestral on BSD Unix, please let me know.
