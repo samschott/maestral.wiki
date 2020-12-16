@@ -13,7 +13,7 @@ Finally, since Maestral is not an official Dropbox App but just a third-party ap
 ## Installation
 
 A binary is provided for macOS High Sierra and higher and can be downloaded from the [releases](https://github.com/SamSchott/maestral-dropbox/releases) tab. On other platforms, you can download and install the Python package from PyPI:
-```console
+```shell
 $ python3 -m pip install --upgrade maestral
 ```
 `pip` will automatically install all dependencies that are required to run Maestral form the command line. If you intend to use the graphical user interface, you will need to install maestral with the gui extra:
@@ -26,8 +26,8 @@ This will install `maestral-qt`, a PyQt5-based user interface, on Linux and `mae
 
 To run Maestral with a GUI, open the installed app on macOS or run `maestral gui` in your system console. Maestral will then guide you through linking your Dropbox account, setting up the location of your local Dropbox folder and choosing which folders to sync locally. It will then live in your system tray, where you can access its menu to pause and resume syncing, change settings and view all recently changed files.
 
-To start Maestral as a command line app, run ``maestral start``. You will be guided through the same setup, but through command line dialogs. When finished, Maestral will keep running in the background as a daemon. You can pause and resume syncing by running ``maestral pause`` and ``maestral resume`` and change sync settings through various commands. To view all available commands, run ``maestral --help``.
+To start Maestral as a command line app, run `maestral start`. You will be guided through the same setup, but through command line dialogs. When finished, Maestral will keep running in the background as a daemon. You can pause and resume syncing by running `maestral pause` and `maestral resume` and change sync settings through various commands. To view all available commands, run `maestral --help`.
 
-Finally, you can always attach a GUI to a running Maestral daemon by running ``maestral gui`` from the command line.
+Finally, you can always attach a GUI to a running Maestral daemon by running `maestral gui` from the command line.
 
 ![screenshot Fedora](https://raw.githubusercontent.com/SamSchott/maestral-dropbox/master/screenshots/Ubuntu.png)
