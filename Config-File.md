@@ -10,14 +10,11 @@ Changes to the other sections may be performed manually but will only take effec
 # The current Dropbox directory
 path = /Users/samschott/Dropbox (Maestral)
 
-# Default directory name for the config
-default_dir_name = Dropbox (Maestral)
-
 # List of excluded files and folders
 excluded_items = ['/test_folder', '/sub/folder'] 
 
 # Config file version (not the Maestral version!)
-version = 12.0.0
+version = 15.0.0
 
 [account]
 
@@ -43,9 +40,6 @@ log_level = 20
 
 # Interval in sec to check for updates
 update_notification_interval = 604800
-
-# Enable or disable automatic error reports
-analytics = False
 
 [sync]
 
