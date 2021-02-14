@@ -11,15 +11,3 @@ You can add other files or folders manually later, by running ``maestral exclude
 ## GUI
 
 When running Maestral for the first time from the GUI, it will guide you through the setup interactively.
-
-Link Maestral:
-
-<img src="https://raw.github.com/SamSchott/maestral-dropbox/master/screenshots/setup_1_link.png" width="500"/>
-
-Choose your Dropbox folder location:
-
-<img src="https://raw.github.com/SamSchott/maestral-dropbox/master/screenshots/setup_2_folder.png" width="500"/>
-
-Choose which folders to sync:
-
-<img src="https://raw.github.com/SamSchott/maestral-dropbox/master/screenshots/setup_3_selective_sync.png" width="500"/>
