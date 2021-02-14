@@ -8,53 +8,50 @@ Usage: maestral [OPTIONS] COMMAND [ARGS]...
   Dropbox client for Linux and macOS.
 
 Options:
-  -V, --version  Show version and exit.
-  -h, --help     Show this message and exit.
+  --version  Show the version and exit.
+  --help     Show this message and exit.
 
 Core Commands:
   start          Start the sync daemon.
   stop           Stop the sync daemon.
-  restart        Restart the sync daemon.
   gui            Run the GUI if installed.
   pause          Pause syncing.
   resume         Resume syncing.
-  link           Link with a Dropbox account.
-  unlink         Unlinks your Dropbox account.
+  auth           Link, unlink and view the Dropbox account.
+  sharelink      Create and manage shared links.
 
 Information:
   status         Show the status of the daemon.
-  file-status    Show the sync status of a local file or folder.
+  filestatus     Show the sync status of a local file or folder.
   activity       Live view of all items being synced.
   history        Show recently changed or added files.
   ls             List contents of a Dropbox directory.
-  account-info   Show linked Dropbox account information.
-  configs        List all configured Dropbox accounts.
-  about          Return the version number and other information.
+  config-files   List all configured Dropbox accounts.
 
 Settings:
   autostart      Automatically start the sync daemon on login.
   excluded       View and manage excluded folders.
   notify         Manage desktop notifications.
-  analytics      Enable or disables sharing of error reports.
 
 Maintenance:
   move-dir       Move the local Dropbox folder.
   rebuild-index  Rebuild the sync index.
+  revs           List old file revisions.
+  diff           Compare two revisions of a file.
   restore        Restore a previous version of a file.
   log            View and manage the log.
+  config         Direct access to config values.
 ```
 
 Help on a specific command is available through `maestral COMMAND --help` and will list allowed arguments and options.
 
-Some commands will always work, e.g., `maestral move-dir` and `maestral unlink`, but some require a running daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message.
+Some commands require a running daemon, e.g., `maestral activity`, `maestral status`, `maestral pause/resume`, etc. If such a command is invoked without a daemon running, it will return with an error message. Other commands will work even if there no running daemon, e.g., `maestral move-dir` and `maestral auth unlink`.
 
 When a command shows paths relative to your Dropbox folder in its output, those paths may be in lower case. This is because Dropbox itself is case-insensitive and Maestral internally converts Dropbox paths to lower case. Formatting of path output may change in the future.
 
 ## Command groups
 
-Of the above commands, `excluded`, `notify` and `log` are "command groups" which bundle sub-commands specific to a certain functionality.
-
-The `excluded` command group can be used to view and manage excluded files and folders:
+Of the above commands, `auth`, `excluded`, `notify`, `log`, and `config` are "command groups" which bundle sub-commands specific to a certain functionality. For example, the `excluded` command group can be used to view and manage excluded files and folders:
 
 ```
 add     Adds an item to the excluded list and re-syncs.
@@ -62,22 +59,7 @@ list    Lists all excluded items.
 remove  Removes an item from the excluded list and re-syncs.
 ```
 
-The `notify` command group can be used to view and manage desktop notification settings:
-
-```
-level   Gets or sets the level for desktop notifications.
-snooze  Snoozes desktop notifications of file changes for a given number of minutes.
-```
-
-The `log` command group provides an interface to manage Maestral's log output:
-
-```
-clear  Clears Maestral's log file.
-level  Gets or sets the log level.
-show   Prints Maestral's logs to the console.
-```
-
-Changes to the log level will immediately affect a running Maestral instance. This functionality is currently only available through the CLI.
+Help for each command group is available via `maestral GROUP --help`.
 
 ## file-status
 
