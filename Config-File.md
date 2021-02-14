@@ -1,6 +1,6 @@
 The config files are located at `$XDG_CONFIG_HOME/maestral` on Linux (typically `~/.config/maestral`) and `~/Library/Application Support/maestral` on macOS. Each configuration will get its own INI file with the settings documented below.
 
-You should never edit the config values in the sections `main` and `account` manually but rather use the corresponding CLI commands or GUI options. This is because changes of these settings require Maestral to perform accompanying actions, e.g., download folders which have been removed from the excluded list or move the local Dropbox directory. Those will not be performed if you edit the options manually.
+You should not edit the config values in the sections `main` and `account` manually but rather use the corresponding CLI commands or GUI options. This is because changes of these settings require Maestral to perform accompanying actions, e.g., download folders which have been removed from the excluded list or move the local Dropbox directory. Those will not be performed if you edit the options manually.
 
 Changes to the other sections may be performed manually but will only take effect once you restart Maestral. Any changes may be overwritten while Maestral is running if you modify the config file through the CLI or GUI. It is therefore recommended to stop the daemon before editing the accompanying config file.
 
@@ -48,5 +48,14 @@ reindex_interval = 604800
 
 # Maximum CPU usage per core
 max_cpu_percent = 20.0
+
+# Maximum sync event history to keep in seconds
+keep_history = 604800
+
+# Whether upload sync is enabled
+upload = True
+
+# Whether download sync is enabled
+download = True
 
 ```
