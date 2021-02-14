@@ -6,8 +6,6 @@
 4. [Command Line Interface](./Command-Line-Interface)
 5. [systemd / launchd](./Systemd-Integration)
 6. [Configuration file](./Config-File)
-7. [Acknowledgements](./Acknowledgements)
-
 
 ## Syncing
 
