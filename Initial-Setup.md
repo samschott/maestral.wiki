@@ -4,7 +4,7 @@ The Maestral GUI defaults to creating a new folder named 'Dropbox (Maestral)' in
 
 When running Maestral for the first time from the command line, it will guide you through the initial setup to link your Dropbox account, give a location for you local Dropbox folder, and select which top-level folders you would like to exclude from syncing. To sync multiple Dropbox accounts, you can optionally provide a `--config-name` argument to create a new configuration.  Otherwise, a default will be used.
 
-<img src="https://github.com/SamSchott/maestral/blob/develop/screenshots/command-line.gif"/>
+<img src="https://github.com/SamSchott/maestral/blob/master/screenshots/command-line.gif"/>
 
 You can add other files or folders manually later, by running ``maestral excluded add`` and see which items are currently excluded with ``maestral excluded list``.
 
