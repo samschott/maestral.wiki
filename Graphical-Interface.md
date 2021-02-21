@@ -9,4 +9,4 @@ When the GUI detects an already running daemon, it will attach itself to the dae
 
 The "Start on login" option for the GUI is currently supported on macOS and on Linux desktops which follow the XDG autostart specification (such as Gnome and KDE Plasma). This does not include the Raspbian desktop.
 
-![macOS GUI](https://github.com/SamSchott/maestral-dropbox/blob/develop/screenshots/macOS_dark.png)
+![macOS GUI](https://github.com/SamSchott/maestral-dropbox/blob/master/screenshots/macOS_dark.png)
